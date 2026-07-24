@@ -10,7 +10,7 @@ Wykonanie komponentów układu hamulcowego, opracowanie uproszczonego modelu zł
 Przeprowadzonie analizy MES z uwzględnieniem realnych warunków brzegowych i obciążeń występujących podczas hamowania, pozwalającej na wyznaczenie rozkładu naprężeń oraz odkształceń wystepujacych w poszczególnych elementach układu hamulcowego.
 
 ### Skanowanie 3D i analiza zużycia
-Repozytorium zawiera również skany 3D zużytej tarczy i klocków hamulcowych. Na ich podstawie wykonano analizę porównawczą nowych i eksploatowanych komponentów z wykorzystaniem map odchyłek, co pozwoliło na ocenę stopnia zużycia oraz identyfikację obszarów największych ubytków materiału.
+Repozytorium zawiera również skany 3D zużytej tarczy hamulcowej. Na ich podstawie wykonano analizę porównawczą nowej i eksploatowanej tarczy z wykorzystaniem map odchyłek, co pozwoliło na ocenę stopnia zużycia oraz identyfikację obszarów największych ubytków materiału.
 
 ### Wykorzystane narzędzia
 - Inventor (modelowanie 3D i dokumentacja techniczna)
