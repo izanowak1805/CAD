@@ -1,2 +1,20 @@
-# CAD
-Portfolio projektów CAD obejmujące modele 3D i rysunki techniczne / CAD design portfolio including 3D models and technical drawings
+# O mnie
+Jestem absolwentką kierunku Inżynieria Produkcji i Jakości AGH. Interesuję się projektowaniem CAD, analizami MES, skanowaniem 3D, drukiem 3D oraz badaniami materiałowymi i wytrzymałościowymi elementów konstrukcyjnych.
+# Portfolio CAD 
+Portfolio projektów z zakresu projektowania, obejmujące dokumentację techniczną, modelowanie CAD, analizy MES oraz skanowanie 3D.
+## Układ hamulcowy
+
+### Projektowanie CAD
+Wykonanie komponentów układu hamulcowego, opracowanie uproszczonego modelu złożeniowego zacisku hamulcowego.
+### Analizy MES
+Przeprowadzonie analizy MES z uwzględnieniem realnych warunków brzegowych i obciążeń występujących podczas hamowania, pozwalającej na wyznaczenie rozkładu naprężeń oraz odkształceń wystepujacych w poszczególnych elementach układu hamulcowego.
+
+### Skanowanie 3D i analiza zużycia
+Repozytorium zawiera również skany 3D zużytej tarczy i klocków hamulcowych. Na ich podstawie wykonano analizę porównawczą nowych i eksploatowanych komponentów z wykorzystaniem map odchyłek, co pozwoliło na ocenę stopnia zużycia oraz identyfikację obszarów największych ubytków materiału.
+
+### Wykorzystane narzędzia
+- Inventor (modelowanie 3D i dokumentacja techniczna)
+- ANSYS (analiza MES)
+- GOM Inspect (oprogramowanie do skanowania i analizy danych 3D)
+## Biżuteria
+Przedstawienie zaprojektowanej zawieszki oraz pierścionka, elementów gotowych do druku 3D. Wydrukowane modele wykorzystane zostaną do odlania gotowej biżuterii z wykorzystaniem metody wosku traconego.
