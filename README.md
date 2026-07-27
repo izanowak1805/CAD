@@ -17,6 +17,8 @@ Przeprowadzonie analizy MES z uwzględnieniem realnych warunków brzegowych i ob
 
 [Warunki brzegowe i obciązenia układu](projekt-układu-hamulcowego/analiza-mes/warunki_brzegowe_i_obciążenia.jpeg)
 
+[Rozkład naprężeń w czasie](projekt-układu-hamulcowego/analiza-mes/symulacja.gif)
+
 Wyniki symulacji:
 
 [Naprężenia układu](projekt-układu-hamulcowego/analiza-mes/naprężenia.png)
