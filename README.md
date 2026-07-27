@@ -3,6 +3,7 @@ Jestem absolwentką kierunku Inżynieria Produkcji i Jakości AGH. Interesuję s
 # Portfolio CAD 
 Portfolio projektów z zakresu projektowania, obejmujące dokumentację techniczną, modelowanie CAD, analizy MES oraz skanowanie 3D.
 ## Układ hamulcowy
+[Uproszczony układ hamulcowy](projekt-układu-hamulcowego/rozstrzelony-widok-układu-hamulcowego.jpeg)
 
 ### Projektowanie CAD
 Wykonanie komponentów układu hamulcowego, opracowanie uproszczonego modelu złożeniowego zacisku hamulcowego.
