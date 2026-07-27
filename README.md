@@ -6,6 +6,11 @@ Portfolio projektów z zakresu projektowania, obejmujące dokumentację technicz
 
 ### Projektowanie CAD
 Wykonanie komponentów układu hamulcowego, opracowanie uproszczonego modelu złożeniowego zacisku hamulcowego.
+
+projekt-układu-hamulcowego/rysunki techniczne
+
+projekt-układu-hamulcowego/rozstrzelony-widok-układu-hamulcowego.jpeg
+
 ### Analizy MES
 Przeprowadzonie analizy MES z uwzględnieniem realnych warunków brzegowych i obciążeń występujących podczas hamowania, pozwalającej na wyznaczenie rozkładu naprężeń oraz odkształceń wystepujacych w poszczególnych elementach układu hamulcowego.
 
