@@ -14,6 +14,15 @@ Wykonanie komponentów układu hamulcowego, opracowanie uproszczonego modelu zł
 ### Analizy MES
 Przeprowadzonie analizy MES z uwzględnieniem realnych warunków brzegowych i obciążeń występujących podczas hamowania, pozwalającej na wyznaczenie rozkładu naprężeń oraz odkształceń wystepujacych w poszczególnych elementach układu hamulcowego.
 
+[Warunki brzegowe i obciązenia układu](projekt-układu-hamulcowego/analiza-mes/warunki_brzegowe_i_obciążenia.jpeg)
+
+Wyniki symulacji:
+
+[Naprężenia układu](projekt-układu-hamulcowego/analiza-mes/naprężenia.png)
+
+[Przemieszczenia układu](projekt-układu-hamulcowego/analiza-mes/przemieszczenia.png)
+
+
 ### Skanowanie 3D i analiza zużycia
 Repozytorium zawiera również skany 3D zużytej tarczy hamulcowej. Na ich podstawie wykonano analizę porównawczą nowej i eksploatowanej tarczy z wykorzystaniem map odchyłek, co pozwoliło na ocenę stopnia zużycia oraz identyfikację obszarów największych ubytków materiału.
 
